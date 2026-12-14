@@ -1,6 +1,6 @@
 ---
 name: Suggest a tool
-about: Suggest an AI or automation tool for a future digest
+about: Suggest an AI or automation tool for this reference
 labels: suggestion
 ---
 
@@ -8,6 +8,6 @@ labels: suggestion
 
 **Link:**
 
-**Category:** (agents / MCP / dev workflow / business / science & lab / data & DevOps / other)
+**Section:** (agents / mcp / dev-workflows / business-automation / science-lab / data-devops / projects)
 
 **Why it's useful:**

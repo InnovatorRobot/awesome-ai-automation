@@ -1,10 +1,10 @@
 ---
 name: Bug report
-about: An example is broken or a digest has a mistake
+about: An example is broken or an entry is wrong
 labels: bug
 ---
 
-**Which digest / example:** (e.g. digests/2026-12-21/03-jira-github-sync)
+**Entry:** (e.g. dev-workflows/jira-github-sync)
 
 **What happened:**
 
