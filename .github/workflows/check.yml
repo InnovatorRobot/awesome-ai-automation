@@ -1,0 +1,44 @@
+name: Check examples
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python syntax check
+        run: |
+          files=$(git ls-files '*.py')
+          if [ -n "$files" ]; then python -m py_compile $files; fi
+
+      - name: Validate JSON and YAML
+        run: |
+          pip install pyyaml
+          python - <<'EOF'
+          import json, subprocess, sys, yaml
+          files = subprocess.check_output(["git", "ls-files"], text=True).split()
+          bad = 0
+          for f in files:
+              try:
+                  if f.endswith(".json"):
+                      json.load(open(f))
+                  elif f.endswith((".yml", ".yaml")):
+                      list(yaml.safe_load_all(open(f)))
+              except Exception as e:
+                  print(f"::error file={f}::{e}"); bad += 1
+          sys.exit(1 if bad else 0)
+          EOF
+
+      - name: Scan for committed secrets
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
