@@ -31,8 +31,8 @@ Each entry also notes **maturity** (experimental / beta / production-ready), **c
 ## Using an example
 
 ```bash
-git clone https://github.com/InnovatorRobot/ai-automation-digest.git
-cd ai-automation-digest/<section>/<entry>
+git clone https://github.com/InnovatorRobot/awesome-ai-automation.git
+cd awesome-ai-automation/<section>/<entry>
 cat README.md   # requirements and run steps are at the top
 ```
 
