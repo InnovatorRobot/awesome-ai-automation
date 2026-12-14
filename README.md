@@ -18,6 +18,16 @@ Every entry explains **what a tool does, when to use it, and how to get it runni
 
 Each section has its own index with every entry, its level and a one-line summary.
 
+## Who it's for
+
+Entries focus on automation that pays off for three kinds of teams, and each one is tagged with who it fits best:
+
+| Tag | Typical use cases |
+|---|---|
+| 🏪 Small business | Email & inbox triage, invoicing, CRM, scheduling, customer support, reporting — with little or no engineering staff |
+| 🧬 Biotech | Bioinformatics pipelines, lab robotics & LIMS, literature and data review, compliance documentation |
+| 💻 Tech company | Dev workflows (Jira ↔ GitHub, CI/CD), agents & MCP, internal tools, DevOps and incident handling |
+
 ## Levels
 
 | Badge | Meaning |

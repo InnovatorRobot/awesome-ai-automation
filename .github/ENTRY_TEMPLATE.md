@@ -2,9 +2,9 @@
 
 > One sentence: what it does.
 
-| Level | Maturity | Cost | Setup time |
-|---|---|---|---|
-| 🟢 Beginner | Production-ready | Free | 5 min |
+| Level | Best for | Maturity | Cost | Setup time |
+|---|---|---|---|---|
+| 🟢 Beginner | 🏪 Small business · 💻 Tech | Production-ready | Free | 5 min |
 
 ## Why use it
 
