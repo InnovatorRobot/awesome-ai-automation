@@ -4,7 +4,6 @@ MCP servers and clients that connect AI assistants to real tools and data: files
 
 | Entry | What it does | Best for | Level | Maturity | Cost |
 |---|---|---|---|---|---|
-
-_Entries are added as they're tested. Suggestions welcome — see [CONTRIBUTING](../CONTRIBUTING.md)._
+| [MCP Git server](mcp-server-git/) | Reference MCP server for Git status, diff, log, commit and branches – pinned, confined configs | 💻 Tech | 🟡 Intermediate | Beta | Free |
 
 [← Back to contents](../README.md)

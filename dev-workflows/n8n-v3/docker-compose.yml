@@ -1,0 +1,18 @@
+# Self-hosted n8n v3, pinned to an exact release.
+# Check https://hub.docker.com/r/n8nio/n8n/tags before changing the tag.
+services:
+  n8n:
+    image: n8nio/n8n:3.5.8
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_ENCRYPTION_KEY=${N8N_ENCRYPTION_KEY}
+      - GENERIC_TIMEZONE=${GENERIC_TIMEZONE}
+      - TZ=${GENERIC_TIMEZONE}
+      - N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true
+    volumes:
+      - n8n_data:/home/node/.n8n
+
+volumes:
+  n8n_data:

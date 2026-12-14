@@ -4,7 +4,7 @@ AI and automation for research: bioinformatics pipelines, lab robotics, protein 
 
 | Entry | What it does | Best for | Level | Maturity | Cost |
 |---|---|---|---|---|---|
-
-_Entries are added as they're tested. Suggestions welcome — see [CONTRIBUTING](../CONTRIBUTING.md)._
+| [AlphaFold Kinome](alphafold-kinome/) | 150M+ predictions of which kinases phosphorylate which Ser/Thr sites, in AlphaFold DB | 🧬 Biotech | 🟢 Beginner | Beta | Free (non-commercial) |
+| [CellGemma](cellgemma/) | Open model predicting gene-expression responses to drugs and knockdowns | 🧬 Biotech | 🔴 Advanced | Experimental | Free (Apache 2.0) |
 
 [← Back to contents](../README.md)

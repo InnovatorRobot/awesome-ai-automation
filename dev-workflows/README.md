@@ -4,7 +4,7 @@ Automating the software workflow: issue trackers ↔ code hosting, CI/CD, code r
 
 | Entry | What it does | Best for | Level | Maturity | Cost |
 |---|---|---|---|---|---|
-
-_Entries are added as they're tested. Suggestions welcome — see [CONTRIBUTING](../CONTRIBUTING.md)._
+| [Crush](crush/) | Open-source multi-provider terminal coding agent with MCP and shared project config | 💻 Tech | 🟡 Intermediate | Production-ready | Free (BYO key) |
+| [n8n v3](n8n-v3/) | Self-hosted workflow automation; pinned Docker setup and 2.x → 3.x upgrade checklist | 🏪 Small business · 💻 Tech | 🟡 Intermediate | Production-ready | Free self-hosted / paid Cloud |
 
 [← Back to contents](../README.md)

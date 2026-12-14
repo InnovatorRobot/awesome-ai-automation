@@ -4,7 +4,6 @@ Automated data pipelines, infrastructure management, monitoring and incident han
 
 | Entry | What it does | Best for | Level | Maturity | Cost |
 |---|---|---|---|---|---|
-
-_Entries are added as they're tested. Suggestions welcome — see [CONTRIBUTING](../CONTRIBUTING.md)._
+| [Claude Tag in Slack](claude-tag-slack/) | Agent in Slack channels for triage and incident investigation | 💻 Tech · 🏪 Small business | 🟢 Beginner | Production-ready | Usage-based (Team/Enterprise) |
 
 [← Back to contents](../README.md)

@@ -1,0 +1,46 @@
+{
+  "advisories": [
+    {
+      "package": "mcp-server-git",
+      "fixed_in": "2026.12.5",
+      "summary": "multiple advisories incl. critical --repository bypass and code execution via repository config",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories"
+    },
+    {
+      "package": "mcp-server-fetch",
+      "fixed_in": "2026.12.5",
+      "summary": "security advisories fixed in servers release v2.7.0",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories"
+    },
+    {
+      "package": "@modelcontextprotocol/server-filesystem",
+      "fixed_in": "2.4.2",
+      "summary": "security advisories fixed in servers release v2.7.0",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories"
+    },
+    {
+      "package": "@modelcontextprotocol/server-memory",
+      "fixed_in": "2.2.3",
+      "summary": "security advisories fixed in servers release v2.7.0",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories"
+    },
+    {
+      "package": "@modelcontextprotocol/server-everything",
+      "fixed_in": "2.4.1",
+      "summary": "security advisories fixed in servers release v2.7.0",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories"
+    },
+    {
+      "package": "@modelcontextprotocol/inspector",
+      "fixed_in": "2.12.0",
+      "summary": "remote code execution on Windows via a malicious OAuth authorization_endpoint",
+      "url": "https://adversa.ai/blog/top-mcp-security-resources-december-2026/"
+    },
+    {
+      "package": "zotero-mcp-server",
+      "bad_versions": ["0.18.1"],
+      "summary": "compromised release with a malware downloader – remove it and rotate credentials",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise"
+    }
+  ]
+}

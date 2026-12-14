@@ -1,0 +1,6 @@
+option auto-summarize-threshold 90
+option compaction tail-tokens 40000
+option save-plans false
+permissions allow view ls grep mcp_git_git_status mcp_git_git_log mcp_git_git_diff
+permissions deny bash
+mcp add git --command sh --args ./git-mcp.sh --timeout 30

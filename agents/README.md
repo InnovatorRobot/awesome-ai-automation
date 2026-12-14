@@ -4,7 +4,6 @@ Frameworks and SDKs for building AI agents that plan, use tools and take actions
 
 | Entry | What it does | Best for | Level | Maturity | Cost |
 |---|---|---|---|---|---|
-
-_Entries are added as they're tested. Suggestions welcome — see [CONTRIBUTING](../CONTRIBUTING.md)._
+| [Claude async tools](claude-async-tools/) | Start slow jobs from a Claude agent, keep working, and receive results later | 💻 Tech · 🧬 Biotech | 🔴 Advanced | Production-ready | Paid (API) |
 
 [← Back to contents](../README.md)
