@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <testsuite name="pytest" tests="4" failures="1" skipped="1">
+    <testcase classname="tests.test_cart" name="test_total" time="0.01"/>
+    <testcase classname="tests.test_cart" name="test_discount" time="0.02">
+      <failure message="assert 90 == 85 | expected 15% off">details</failure>
+    </testcase>
+    <testcase classname="tests.test_cart" name="test_empty" time="0.01"/>
+    <testcase classname="tests.test_pay" name="test_live_gateway" time="0.00"><skipped message="needs network"/></testcase>
+  </testsuite>
+</testsuites>

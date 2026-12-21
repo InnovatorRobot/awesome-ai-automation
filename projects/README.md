@@ -5,5 +5,6 @@ End-to-end mini projects that combine several tools into something useful. Each 
 | Project | What you'll build | Best for | Tools used | Level |
 |---|---|---|---|---|
 | [MCP config guard](mcp-config-guard/) | A scanner and CI check that blocks vulnerable, compromised or unpinned MCP servers in pull requests | 💻 Tech | MCP Git server, Crush, GitHub Actions | 🟡 Intermediate |
+| [Lab protocol assistant](lab-protocol-assistant/) | An MCP server that turns DNA concentrations into a checked, simulated robot protocol | 🧬 Biotech | MCP skills server, Opentrons Python API | 🔴 Advanced |
 
 [← Back to contents](../README.md)

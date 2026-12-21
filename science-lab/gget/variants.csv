@@ -1,0 +1,4 @@
+mutation,mut_ID,seq_ID
+c.10C>T,variant_ok,TP53
+c.13_15del,deletion_ok,TP53
+c.20G>A,wrong_reference_base,TP53
