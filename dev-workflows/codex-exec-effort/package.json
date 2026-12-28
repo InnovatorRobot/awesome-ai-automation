@@ -1,0 +1,12 @@
+{
+  "name": "codex-exec-effort-example",
+  "private": true,
+  "description": "Size-aware Codex reviews and release notes from the command line",
+  "scripts": {
+    "review": "./ai-review.sh",
+    "notes": "./release-notes.sh"
+  },
+  "devDependencies": {
+    "@openai/codex": "0.180.0"
+  }
+}

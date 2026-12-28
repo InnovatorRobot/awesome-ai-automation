@@ -1,0 +1,5 @@
+From: billing@greenleaf-supplies.example
+Subject: Re: Invoice GL-2291 for December (resent)
+
+Resending GL-2291 from 2026-12-18 in case it got lost: total EUR 246.60
+(subtotal 205.50, VAT 41.10), due 2027-01-17.

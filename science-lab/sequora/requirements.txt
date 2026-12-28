@@ -1,0 +1,2 @@
+# No third-party packages: the script uses only the Python standard library.
+# Sequora itself is installed with pixi (see README).

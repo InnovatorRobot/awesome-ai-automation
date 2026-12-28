@@ -1,0 +1,5 @@
+From: jamie@example.com
+Subject: Charged twice for order #4821
+
+Hi, I was charged twice for my order #4821 last Friday. Can you check and
+refund the duplicate? The order itself arrived fine. Thanks, Jamie

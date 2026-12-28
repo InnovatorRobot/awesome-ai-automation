@@ -1,0 +1,8 @@
+From: accounts@brightclean.example
+Subject: BrightClean invoice #BC-0457
+
+Window cleaning, 4 visits in December: 160.00
+Subtotal: 160.00
+Tax: 12.80
+Total: 182.80 USD
+Invoice date: 2026-12-20. Due: 2027-01-05.
